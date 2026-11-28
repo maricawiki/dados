@@ -13,12 +13,51 @@ concurrency:
   group: dair-agregados-${{ github.ref }}
   cancel-in-progress: true
 jobs:
+  infraestrutura:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      consultar: ${{ steps.escopo.outputs.consultar }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - run: |
+          python -m py_compile scripts/monitorar_dair_agregados.py scripts/produzir_dair_detalhes.py
+          python scripts/validar_lote_02.py
+          python scripts/validar_dair_detalhes.py
+      - name: Distinguir alteração de dados e código de alteração administrativa
+        id: escopo
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ "$EVENT" != pull_request ]; then
+            echo 'consultar=true' >> "$GITHUB_OUTPUT"
+          else
+            git diff --name-only "$BASE"..."$HEAD" > "$RUNNER_TEMP/dair-escopo.txt"
+            if grep -Eq '^(observatorio/PREV-005|scripts/(monitorar_dair_agregados|produzir_dair_detalhes|dair_minimizacao|validar_dair_detalhes)\.py$)' "$RUNNER_TEMP/dair-escopo.txt"; then
+              echo 'consultar=true' >> "$GITHUB_OUTPUT"
+            else
+              echo 'consultar=false' >> "$GITHUB_OUTPUT"
+              echo "::notice::PR administrativo: validação local concluída; consulta oficial permanece ativa nos seus gatilhos próprios. Revisão DAIR: issue #38."
+            fi
+          fi
   monitorar:
+    needs: infraestrutura
+    if: needs.infraestrutura.outputs.consultar == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
       - name: Conferir agregados oficiais sem gravar dados detalhados
