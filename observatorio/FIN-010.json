@@ -15,7 +15,7 @@
     "sistema": "Siconfi — Declaração de Contas Anuais",
     "endpoint": "https://apidatalake.tesouro.gov.br/ords/cdwhprd/siconfi/tt/dca",
     "documentacao": "https://apidatalake.tesouro.gov.br/docs/siconfi/",
-    "consulta_execucao": "https://github.com/viniciusmoro79/leis/actions/runs/43796329192",
+    "consulta_execucao": "https://github.com/maricawiki/site/actions/runs/43796329192",
     "anexo": "DCA-Anexo I-C",
     "estagio": "Receitas Brutas Realizadas",
     "codigos_conta": [

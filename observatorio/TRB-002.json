@@ -19,9 +19,9 @@
     "codigo_municipio_mte": "330270",
     "data_extracao": "2026-11-15",
     "auditorias": [
-      "https://github.com/viniciusmoro79/leis/actions/runs/43744469074",
-      "https://github.com/viniciusmoro79/leis/actions/runs/43743357682",
-      "https://github.com/viniciusmoro79/leis/actions/runs/43731887554"
+      "https://github.com/maricawiki/site/actions/runs/43744469074",
+      "https://github.com/maricawiki/site/actions/runs/43743357682",
+      "https://github.com/maricawiki/site/actions/runs/43731887554"
     ],
     "api": "https://idr.marica.rj.gov.br/api/socioeconomico/boletim",
     "acesso": "2026-11-15",

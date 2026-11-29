@@ -20,7 +20,7 @@
     "rota": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATBHE/estatisticasSinac.app/EstatisticasOptantesPorDataMunicipio.aspx",
     "municipios": "5853",
     "metodo": "HTTPS/ASP.NET, GET e POST com __VIEWSTATE; cada exercício de modo individual",
-    "execucao_geracao": "https://github.com/viniciusmoro79/leis/actions/runs/43869457581"
+    "execucao_geracao": "https://github.com/maricawiki/site/actions/runs/43869457581"
   },
   "metodologia": "Estoque de empresas optantes pelo Simples Nacional em 31 de dezembro. O conjunto já inclui os MEIs enquadrados no SIMEI; não somar as duas séries.",
   "validacoes": [

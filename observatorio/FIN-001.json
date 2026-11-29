@@ -20,7 +20,7 @@
     "consulta": "2026-11-15",
     "municipio": "Maricá, Rio de Janeiro",
     "codigo_ibge": "3302700",
-    "auditoria": "https://github.com/viniciusmoro79/leis/actions/runs/43710602574",
+    "auditoria": "https://github.com/maricawiki/site/actions/runs/43710602574",
     "regras": "an_exercicio=ano&id_ente=3302700&no_anexo=DCA-Anexo I-C ou I-D; cod_conta=TotalReceitas ou TotalDespesas; rotulo=Padrão",
     "anexos": [
       "DCA-Anexo I-C"

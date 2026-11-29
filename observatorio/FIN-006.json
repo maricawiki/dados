@@ -20,7 +20,7 @@
     "sistema": "Siconfi — DCA",
     "endpoint": "https://apidatalake.tesouro.gov.br/ords/cdwhprd/siconfi/tt/dca",
     "documentacao": "https://apidatalake.tesouro.gov.br/docs/siconfi/",
-    "auditoria": "https://github.com/viniciusmoro79/leis/actions/runs/43711568247",
+    "auditoria": "https://github.com/maricawiki/site/actions/runs/43711568247",
     "conferencia": "2026-11-15",
     "ente_ibge": "3302700",
     "cod_conta_pessoal": "DO3.1.00.00.00.00",

@@ -19,8 +19,8 @@
     "rota": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATBHE/estatisticasSinac.app/EstatisticasOptantesPorDataMunicipio.aspx",
     "municipios": "https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATBHE/estatisticasSinac.app/ConsultaMunicipios.aspx",
     "metodo": "HTTPS GET + POST/ASP.NET com __VIEWSTATE; lista municipal da própria Receita",
-    "verificacao_primaria": "https://github.com/viniciusmoro79/leis/actions/runs/43861560163",
-    "execucao_geracao": "https://github.com/viniciusmoro79/leis/actions/runs/43863651918"
+    "verificacao_primaria": "https://github.com/maricawiki/site/actions/runs/43861560163",
+    "execucao_geracao": "https://github.com/maricawiki/site/actions/runs/43863651918"
   },
   "metodologia": "Quantitativo histórico de empresas optantes pelo SIMEI na data de referência, abrangendo o total geral, sem limitar aos formalizados exclusivamente pelo Portal. Não são empresas abertas no exercício.",
   "formula": null,

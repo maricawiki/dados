@@ -32,7 +32,7 @@
       "serie": "/assets/observatorio/FIN-POP-IBGE-2019-2025.json",
       "observacoes": "Estimativas anuais oficiais e Censo 2022 identificados separadamente"
     },
-    "execucao_integracao": "https://github.com/viniciusmoro79/leis/actions/runs/43836444829"
+    "execucao_integracao": "https://github.com/maricawiki/site/actions/runs/43836444829"
   },
   "limites": "Não usar valores per capita de 2023 sem população oficial referente ao próprio exercício; série nominal (sem deflator). 2022 é Censo, não estimativa anual; comparabilidade entre as duas bases exige cautela. Período 2000–2018 pendente.",
   "serie": [
