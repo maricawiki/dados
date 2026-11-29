@@ -46,7 +46,7 @@
       "url": "https://apisidra.ibge.gov.br/values/t/9582/n6/3302700/p/2022-2024/v/2585/c12762/all"
     },
     "nota_tecnica_ruptura": "https://www.ibge.gov.br/estatisticas/economicas/comercio/9016-estatisticas-do-cadastro-central-de-empresas.html",
-    "workflow_integracao": "https://github.com/viniciusmoro79/leis/actions/runs/43854861972"
+    "workflow_integracao": "https://github.com/maricawiki/site/actions/runs/43854861972"
   },
   "metodologia": "Tabulação por seção de atividade principal CNAE 2.0. Participação de cada seção = valor informado / total da própria tabela e ano. Não converter traços da fonte em zero e não combinar metodologia anterior e posterior a 2022.",
   "regra_conciliacao": "Soma dos valores numéricos das 21 seções comparada apenas ao total da mesma tabela. Um resíduo, se existente, é identificado sem atribuição artificial a seções ausentes.",

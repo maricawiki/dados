@@ -15,7 +15,7 @@
   "fonte": {
     "orgao": "Inep / Censo Escolar",
     "pagina": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-distorcao-idade-serie",
-    "extracao_auditada": "https://github.com/viniciusmoro79/leis/actions/runs/43749635808",
+    "extracao_auditada": "https://github.com/maricawiki/site/actions/runs/43749635808",
     "arquivo_mestre": "planejamento/observatorio/fontes/inep-distorcao-marica-2016-2025.json",
     "arquivos": [
       {

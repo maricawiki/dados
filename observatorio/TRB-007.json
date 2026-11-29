@@ -20,7 +20,7 @@
     "nome_municipio": "Maricá",
     "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/rais/rais-2025/rais-2025-tabelas.xlsx/@@download/file",
     "conferencia": "2026-11-15",
-    "auditoria": "https://github.com/viniciusmoro79/leis/actions/runs/43729150009",
+    "auditoria": "https://github.com/maricawiki/site/actions/runs/43729150009",
     "criterio": "Estoque anual de vínculos formais RAIS; valores oficiais por setor, incluindo o agregado total, em 31 de dezembro de cada ano"
   },
   "serie": [

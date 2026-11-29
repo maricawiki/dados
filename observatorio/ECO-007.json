@@ -13,8 +13,8 @@
     "variavel": "abs_rais_estabelecimentos",
     "espelho_independente": "https://github.com/jtrecenti/painel-onmt/releases/download/dados-2026-09-02/rais.parquet",
     "sha256": "cc1d85dd8afaf5d5f650d55bfd299dd33764c08157734aa6e928748d345404d9",
-    "auditoria": "https://github.com/viniciusmoro79/leis/actions/runs/43857008196",
-    "execucao": "https://github.com/viniciusmoro79/leis/actions/runs/43859053664",
+    "auditoria": "https://github.com/maricawiki/site/actions/runs/43857008196",
+    "execucao": "https://github.com/maricawiki/site/actions/runs/43859053664",
     "documentacao_oficial": "https://acesso.trabalho.gov.br/portal-pdet/o-pdet/portifolio-de-produtos/bases-de-dados.htm"
   },
   "metodologia": "Quatro portes somam o total anual do índice RAIS/ONMT. Taxas derivadas exclusivamente da mesma série. Não houve imputação.",

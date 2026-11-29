@@ -18,7 +18,7 @@
     "observacao": "Somente movimentações dentro do prazo (MOV); eventuais FOR e EXC posteriores podem revisar o período.",
     "url_oficial": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/microdados-rais-e-caged",
     "metodologia_salario": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/novo-caged/2026/setembro/sumario-executivo_setembro-de-2026.pdf",
-    "comprovante_extracao": "https://github.com/viniciusmoro79/leis/actions/runs/43726820275",
+    "comprovante_extracao": "https://github.com/maricawiki/site/actions/runs/43726820275",
     "data_extracao": "2026-11-15",
     "codigo_municipio": "330270",
     "referencia": "2026-09"
