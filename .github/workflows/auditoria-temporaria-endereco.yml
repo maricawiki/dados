@@ -1,0 +1,44 @@
+name: Auditar referências legadas (temporário)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/auditoria-temporaria-endereco.yml'
+permissions:
+  contents: read
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Listar arquivos e linhas, sem imprimir conteúdo
+        shell: bash
+        run: |
+          python - <<'PY'
+          import pathlib, re, subprocess
+          owner = 'vinicius' + 'moro79'
+          repo = 'leis'
+          pattern = re.compile(re.escape(owner) + r'(?:/|%2f|\\/)' + repo + r'\b|' + re.escape(owner) + r'\.github\.io/' + repo + r'\b', re.I)
+          files = subprocess.check_output(['git','ls-files','-z']).split(b'\0')
+          matched = total = 0
+          for raw in files:
+              if not raw:
+                  continue
+              p = pathlib.Path(raw.decode('utf-8'))
+              try:
+                  data = p.read_bytes()
+                  if b'\0' in data:
+                      continue
+                  s = data.decode('utf-8')
+              except (UnicodeError, OSError):
+                  continue
+              lines = [str(i) for i,l in enumerate(s.splitlines(),1) if pattern.search(l)]
+              if lines:
+                  matched += 1
+                  total += len(lines)
+                  print(f'{p}: {",".join(lines)}')
+          print(f'ARQUIVOS_COM_REFERENCIAS={matched}; LINHAS={total}')
+          PY
