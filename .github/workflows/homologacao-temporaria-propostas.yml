@@ -1,0 +1,83 @@
+name: Homologação isolada de proposta pública
+on:
+  pull_request:
+    branches: [homologacao/base-dados-20261129]
+    paths: [".github/workflows/homologacao-temporaria-propostas.yml"]
+permissions:
+  contents: read
+jobs:
+  produzir:
+    if: github.repository == 'maricawiki/dados' && github.actor == 'viniciusmoro79' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'homologacao/executar-dados-20261129'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.12"
+      - name: Preparar artefato controlado sem modificar valores
+        run: |
+          python - <<'PY'
+          import json, os, sys
+          from pathlib import Path
+          sys.path.insert(0,"scripts")
+          from publicar_propostas import blob, encode
+          data=Path("observatorio")
+          target=Path(os.environ["RUNNER_TEMP"])/"fixture"
+          target.mkdir()
+          name="ECO-001.json"
+          old=(data/name).read_bytes()
+          new=old+b"\n"
+          assert old!=new and json.loads(old)==json.loads(new)
+          manifest=json.loads((data/"lote-03.manifest.json").read_text())
+          assert manifest["files"][name]==blob(old)
+          manifest["files"][name]=blob(new)
+          (target/name).write_bytes(new)
+          (target/"lote-03.manifest.json").write_bytes(encode(manifest))
+          print("Fixture: bytes novos, JSON semanticamente idêntico; nenhum valor fictício.")
+          PY
+          git diff --exit-code
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pib-proposta
+          path: ${{ runner.temp }}/fixture/
+          retention-days: 1
+  propor:
+    needs: produzir
+    if: github.repository == 'maricawiki/dados' && github.actor == 'viniciusmoro79' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'homologacao/executar-dados-20261129'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          path: ${{ runner.temp }}/propostas
+      - name: Validar com consumidor de produção, criar branch e PR isolados
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python scripts/publicar_propostas.py --artefatos "$RUNNER_TEMP/propostas" --fonte "Propor PIB municipal SIDRA (sem publicar)" --aplicar
+          git add observatorio/
+          test "$(git diff --cached --name-only)" = "$(printf 'observatorio/ECO-001.json\nobservatorio/lote-03.manifest.json')"
+          branch="homologacao/dados-proposta-$GITHUB_RUN_ID"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout -b "$branch"
+          git commit -m 'TESTE: proposta isolada, sem alteração de valores'
+          git push origin "$branch"
+          git rev-parse HEAD
+          gh workflow run publicar-propostas.yml --ref "$branch"
+          gh pr create --draft --base homologacao/base-dados-20261129 --head "$branch" --title "TESTE — homologação isolada de proposta de dados" --body "NÃO MERGEAR. Fixture de bytes novos com JSON semanticamente idêntico. Base de homologação, nunca main. Validadores reais e despacho explícito. Encerrar após conferência."
