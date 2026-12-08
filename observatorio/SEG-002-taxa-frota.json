@@ -12,9 +12,9 @@
     "orgao": "Instituto de Segurança Pública do Rio de Janeiro",
     "arquivo": "BaseMunicipioMensal.csv",
     "url": "https://www.ispdados.rj.gov.br/Arquivos/BaseMunicipioMensal.csv",
-    "sha256": "168185ab701253875f6be183143aac77f6d3d8227379340d647b210fcac37b06",
+    "sha256": "8e2428062a6f7510256da7cc9112be67afdaf4b97d1a71f089d388f88cb63f06",
     "encoding": "cp1252",
-    "extracao_utc": "2026-11-15"
+    "extracao_utc": "2026-12-08"
   },
   "fonte_frota_senatran": [
     {
