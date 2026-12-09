@@ -1,0 +1,33 @@
+{
+  "id": "DEM-012",
+  "titulo": "Óbitos por mil habitantes",
+  "tema": "Demografia",
+  "codigo_ibge": "3302700",
+  "municipio": "Maricá",
+  "unidade": "por mil habitantes",
+  "periodicidade": "anual",
+  "status": "proposta_para_revisao",
+  "recorte_territorial": "residência do falecido",
+  "fonte": {
+    "instituicao": "IBGE",
+    "pesquisa": "Estatísticas do Registro Civil",
+    "tabela": 2654,
+    "variavel": 343,
+    "url": "https://apisidra.ibge.gov.br/values/t/2654/n6/3302700/v/343/p/all/c244/0/c1836/0/c2/0/c260/0/c257/0",
+    "consulta": "2026-12-09T18:51:22.330638+00:00",
+    "sha256_resposta_informado_no_relatorio": "778c7c3da420eb9a012107fdd1390ebf8c2fc3b97e4fb685de409f3ba7e54876"
+  },
+  "cobertura": {
+    "inicio": 2014,
+    "fim": 2025
+  },
+  "serie": "DEM-012.csv",
+  "notas": [
+    "2023 sem denominador; não imputar.",
+    "Censo 2022 tem data de referência distinta das estimativas de julho.",
+    "Casamentos e divórcios referem-se ao local do registro/ação, não necessariamente à residência; razão descritiva, não taxa de risco."
+  ],
+  "formula": "valor / população * 1000",
+  "fonte_dados": "DEM-008.csv",
+  "denominador": "POP-IBGE-MARICA-2014-2025.json"
+}

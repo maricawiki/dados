@@ -1,0 +1,29 @@
+{
+  "id": "DEM-008",
+  "titulo": "Óbitos ocorridos no ano",
+  "tema": "Demografia",
+  "codigo_ibge": "3302700",
+  "municipio": "Maricá",
+  "unidade": "Pessoas",
+  "periodicidade": "anual",
+  "status": "proposta_para_revisao",
+  "recorte_territorial": "residência do falecido",
+  "fonte": {
+    "instituicao": "IBGE",
+    "pesquisa": "Estatísticas do Registro Civil",
+    "tabela": 2654,
+    "variavel": 343,
+    "url": "https://apisidra.ibge.gov.br/values/t/2654/n6/3302700/v/343/p/all/c244/0/c1836/0/c2/0/c260/0/c257/0",
+    "consulta": "2026-12-09T18:51:22.330638+00:00",
+    "sha256_resposta_informado_no_relatorio": "778c7c3da420eb9a012107fdd1390ebf8c2fc3b97e4fb685de409f3ba7e54876"
+  },
+  "cobertura": {
+    "inicio": 2003,
+    "fim": 2025
+  },
+  "serie": "DEM-008.csv",
+  "notas": [
+    "Totais das categorias da tabela indicada; não equiparar automaticamente a outros recortes ou pesquisas.",
+    "Cobertura da tabela consultada, não necessariamente toda a série histórica disponível."
+  ]
+}

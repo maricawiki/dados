@@ -1,0 +1,33 @@
+{
+  "id": "DEM-013",
+  "titulo": "Casamentos por mil habitantes",
+  "tema": "Demografia",
+  "codigo_ibge": "3302700",
+  "municipio": "Maricá",
+  "unidade": "por mil habitantes",
+  "periodicidade": "anual",
+  "status": "proposta_para_revisao",
+  "recorte_territorial": "lugar do registro",
+  "fonte": {
+    "instituicao": "IBGE",
+    "pesquisa": "Estatísticas do Registro Civil",
+    "tabela": 4412,
+    "variavel": 4993,
+    "url": "https://apisidra.ibge.gov.br/values/t/4412/n6/3302700/v/4993/p/all/c244/0/c664/0/c665/0/c666/0/c667/0",
+    "consulta": "2026-12-09T18:51:22.330638+00:00",
+    "sha256_resposta_informado_no_relatorio": "a61b6071921a5c7d422fb37adf94b99d260e3f646b536223e3a58aec14c5091e"
+  },
+  "cobertura": {
+    "inicio": 2014,
+    "fim": 2025
+  },
+  "serie": "DEM-013.csv",
+  "notas": [
+    "2023 sem denominador; não imputar.",
+    "Censo 2022 tem data de referência distinta das estimativas de julho.",
+    "Casamentos e divórcios referem-se ao local do registro/ação, não necessariamente à residência; razão descritiva, não taxa de risco."
+  ],
+  "formula": "valor / população * 1000",
+  "fonte_dados": "DEM-009.csv",
+  "denominador": "POP-IBGE-MARICA-2014-2025.json"
+}
