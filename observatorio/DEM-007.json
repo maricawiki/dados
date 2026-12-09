@@ -1,0 +1,29 @@
+{
+  "id": "DEM-007",
+  "titulo": "Nascidos vivos ocorridos no ano",
+  "tema": "Demografia",
+  "codigo_ibge": "3302700",
+  "municipio": "Maricá",
+  "unidade": "Pessoas",
+  "periodicidade": "anual",
+  "status": "proposta_para_revisao",
+  "recorte_territorial": "residência da mãe",
+  "fonte": {
+    "instituicao": "IBGE",
+    "pesquisa": "Estatísticas do Registro Civil",
+    "tabela": 2612,
+    "variavel": 218,
+    "url": "https://apisidra.ibge.gov.br/values/t/2612/n6/3302700/v/218/p/all/c235/0/c2/0/c237/0/c238/0/c240/0",
+    "consulta": "2026-12-09T18:51:22.330638+00:00",
+    "sha256_resposta_informado_no_relatorio": "f8a57eb6faf8244e72ef5c13e448a084cb81ad6abb7c42eb7c4ef33d70d4b6d2"
+  },
+  "cobertura": {
+    "inicio": 2003,
+    "fim": 2025
+  },
+  "serie": "DEM-007.csv",
+  "notas": [
+    "Totais das categorias da tabela indicada; não equiparar automaticamente a outros recortes ou pesquisas.",
+    "Cobertura da tabela consultada, não necessariamente toda a série histórica disponível."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "DEM-010",
+  "titulo": "Divórcios concedidos em primeira instância ou por escritura",
+  "tema": "Demografia",
+  "codigo_ibge": "3302700",
+  "municipio": "Maricá",
+  "unidade": "Unidades",
+  "periodicidade": "anual",
+  "status": "proposta_para_revisao",
+  "recorte_territorial": "lugar da ação do processo",
+  "fonte": {
+    "instituicao": "IBGE",
+    "pesquisa": "Estatísticas do Registro Civil",
+    "tabela": 1695,
+    "variavel": 393,
+    "url": "https://apisidra.ibge.gov.br/values/t/1695/n6/3302700/v/393/p/all/c345/0/c274/0/c275/0/c269/0",
+    "consulta": "2026-12-09T18:51:22.330638+00:00",
+    "sha256_resposta_informado_no_relatorio": "d71559811293630491f98db0f2f98b7f694c56f9528f80a77c5bf8989d2ca5db"
+  },
+  "cobertura": {
+    "inicio": 2009,
+    "fim": 2025
+  },
+  "serie": "DEM-010.csv",
+  "notas": [
+    "Totais das categorias da tabela indicada; não equiparar automaticamente a outros recortes ou pesquisas.",
+    "Cobertura da tabela consultada, não necessariamente toda a série histórica disponível."
+  ]
+}
