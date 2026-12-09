@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 
 TABLES = {"DEM-007": 2612, "DEM-008": 2654, "DEM-009": 4412, "DEM-010": 1695}
 MUNICIPIO = "3302700"
+VARIABLES = {"DEM-007": 218, "DEM-008": 343, "DEM-009": 4993, "DEM-010": 393}
 
 def fetch(url):
     with urlopen(url, timeout=90) as response:
@@ -25,7 +26,7 @@ def collect(out):
             (out / f"{code}-metadados.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
             (out / f"{code}-periodos.json").write_text(json.dumps(periods, ensure_ascii=False, indent=2), encoding="utf-8")
             variables = meta["variaveis"]
-            candidates = [v for v in variables if "percentual" not in v["nome"].lower() and "número" in v["nome"].lower()]
+            candidates = [v for v in variables if v["id"] == VARIABLES[code] and v["unidade"] in ("Pessoas", "Unidades")]
             if len(candidates) != 1:
                 raise ValueError(f"Variável absoluta ambígua: {candidates}")
             variable = candidates[0]["id"]
