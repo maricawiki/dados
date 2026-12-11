@@ -24,7 +24,7 @@
     },
     {
       "competencia": "2014-05",
-      "taxa": "0.7"
+      "taxa": "0.69"
     },
     {
       "competencia": "2014-06",
@@ -52,7 +52,7 @@
     },
     {
       "competencia": "2014-12",
-      "taxa": "0.69"
+      "taxa": "0.68"
     },
     {
       "competencia": "2015-01",
@@ -64,7 +64,7 @@
     },
     {
       "competencia": "2015-03",
-      "taxa": "0.69"
+      "taxa": "0.67"
     },
     {
       "competencia": "2015-04",
@@ -124,7 +124,7 @@
     },
     {
       "competencia": "2016-06",
-      "taxa": "0.67"
+      "taxa": "0.63"
     },
     {
       "competencia": "2016-07",
@@ -140,7 +140,7 @@
     },
     {
       "competencia": "2016-10",
-      "taxa": "0.66"
+      "taxa": "0.62"
     },
     {
       "competencia": "2016-11",
@@ -148,11 +148,11 @@
     },
     {
       "competencia": "2016-12",
-      "taxa": "0.66"
+      "taxa": "0.62"
     },
     {
       "competencia": "2017-01",
-      "taxa": "0.66"
+      "taxa": "0.62"
     },
     {
       "competencia": "2017-02",
@@ -164,11 +164,11 @@
     },
     {
       "competencia": "2017-04",
-      "taxa": "0.66"
+      "taxa": "0.61"
     },
     {
       "competencia": "2017-05",
-      "taxa": "0.66"
+      "taxa": "0.61"
     },
     {
       "competencia": "2017-06",
@@ -176,7 +176,7 @@
     },
     {
       "competencia": "2017-07",
-      "taxa": "0.65"
+      "taxa": "0.6"
     },
     {
       "competencia": "2017-08",
@@ -204,7 +204,7 @@
     },
     {
       "competencia": "2018-02",
-      "taxa": "0.64"
+      "taxa": "0.59"
     },
     {
       "competencia": "2018-03",
@@ -244,11 +244,11 @@
     },
     {
       "competencia": "2018-12",
-      "taxa": "0.63"
+      "taxa": "0.57"
     },
     {
       "competencia": "2019-01",
-      "taxa": "0.63"
+      "taxa": "0.57"
     },
     {
       "competencia": "2019-02",
@@ -292,7 +292,7 @@
     },
     {
       "competencia": "2019-12",
-      "taxa": "0.62"
+      "taxa": "0.55"
     },
     {
       "competencia": "2020-01",
@@ -324,7 +324,7 @@
     },
     {
       "competencia": "2020-08",
-      "taxa": "0.61"
+      "taxa": "0.53"
     },
     {
       "competencia": "2020-09",
@@ -392,7 +392,7 @@
     },
     {
       "competencia": "2022-01",
-      "taxa": "0.59"
+      "taxa": "0.51"
     },
     {
       "competencia": "2022-02",
@@ -472,7 +472,7 @@
     },
     {
       "competencia": "2023-09",
-      "taxa": "0.59"
+      "taxa": "0.48"
     },
     {
       "competencia": "2023-10",
@@ -492,7 +492,7 @@
     },
     {
       "competencia": "2024-02",
-      "taxa": "0.59"
+      "taxa": "0.48"
     },
     {
       "competencia": "2024-03",
@@ -533,6 +533,82 @@
     {
       "competencia": "2024-12",
       "taxa": "0"
+    },
+    {
+      "competencia": "2025-01",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2025-02",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2025-03",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2025-04",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2025-05",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2025-06",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2025-07",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2025-08",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2025-09",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2025-10",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2025-11",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2025-12",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2026-01",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2026-02",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2026-03",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2026-04",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2026-05",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2026-06",
+      "taxa": "0"
+    },
+    {
+      "competencia": "2026-07",
+      "taxa": "0"
     }
   ],
   "anual": [
@@ -569,10 +645,10 @@
     "orgao": "Instituto de Segurança Pública do Rio de Janeiro",
     "taxas_mensais": {
       "url": "https://www.ispdados.rj.gov.br/Arquivos/BaseMunicipioTaxaMes.csv",
-      "sha256": "4aa75a0378f30a441d80e5b848d68a4af146909fd93bfb11c4b244f7b9cfccb4",
+      "sha256": "409d73fabb3ae6059851f9bbf2f2cb81c948377c36d641e0f9e229e54d54c4bf",
       "encoding": "cp1252",
       "inicio": "2014-01",
-      "fim": "2024-12"
+      "fim": "2026-07"
     },
     "taxas_anuais": {
       "url": "https://www.ispdados.rj.gov.br/Arquivos/BaseMunicipioTaxaAno.csv",
@@ -582,7 +658,7 @@
       "fim": "2020"
     },
     "metodologia_populacao": "https://www.ispdados.rj.gov.br/metodologiaCalPopulacao.html",
-    "extracao_utc": "2026-11-15"
+    "extracao_utc": "2026-12-08"
   },
   "ressalvas": [
     "As taxas mensais não são somáveis; para taxa anual utilizar somente a base anual oficial.",

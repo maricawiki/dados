@@ -6,7 +6,7 @@
   "codigo_ibge": "3302700",
   "municipio": "Maricá (RJ)",
   "periodicidade": "mensal",
-  "periodo_disponivel": "2014-01–2026-09",
+  "periodo_disponivel": "2014-01–2026-10",
   "unidade": "vítimas",
   "variavel_isp": "lesao_corp_dolosa",
   "agregado_isp": false,
@@ -14,9 +14,9 @@
     "orgao": "Instituto de Segurança Pública do Rio de Janeiro",
     "arquivo": "BaseMunicipioMensal.csv",
     "url": "https://www.ispdados.rj.gov.br/Arquivos/BaseMunicipioMensal.csv",
-    "sha256": "168185ab701253875f6be183143aac77f6d3d8227379340d647b210fcac37b06",
+    "sha256": "8e2428062a6f7510256da7cc9112be67afdaf4b97d1a71f089d388f88cb63f06",
     "encoding": "cp1252",
-    "extracao_utc": "2026-11-15"
+    "extracao_utc": "2026-12-08"
   },
   "metodologia": "Filtro de Maricá pelo código municipal 330270, leitura dos valores publicados no campo oficial. Não há projeções, taxas calculadas ou preenchimento de meses ausentes.",
   "limitacoes": "Os valores oficiais podem ser retificados. Períodos incompletos sinalizados. Unidades podem ser vítimas, casos ou registros. Agregados não podem ser somados às suas categorias componentes.",
@@ -632,6 +632,10 @@
     {
       "competencia": "2026-09",
       "registros": 74
+    },
+    {
+      "competencia": "2026-10",
+      "registros": 118
     }
   ]
 }

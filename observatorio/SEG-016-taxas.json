@@ -8,531 +8,607 @@
   "mensal": [
     {
       "competencia": "2014-01",
-      "taxa": "72.87"
+      "taxa": "72.39"
     },
     {
       "competencia": "2014-02",
-      "taxa": "57.89"
+      "taxa": "57.43"
     },
     {
       "competencia": "2014-03",
-      "taxa": "62.7"
+      "taxa": "62.11"
     },
     {
       "competencia": "2014-04",
-      "taxa": "57.65"
+      "taxa": "57.02"
     },
     {
       "competencia": "2014-05",
-      "taxa": "48.41"
+      "taxa": "47.81"
     },
     {
       "competencia": "2014-06",
-      "taxa": "42"
+      "taxa": "41.43"
     },
     {
       "competencia": "2014-07",
-      "taxa": "46.12"
+      "taxa": "45.42"
     },
     {
       "competencia": "2014-08",
-      "taxa": "57.88"
+      "taxa": "56.9"
     },
     {
       "competencia": "2014-09",
-      "taxa": "50.11"
+      "taxa": "49.18"
     },
     {
       "competencia": "2014-10",
-      "taxa": "56.96"
+      "taxa": "55.8"
     },
     {
       "competencia": "2014-11",
-      "taxa": "49.91"
+      "taxa": "48.81"
     },
     {
       "competencia": "2014-12",
-      "taxa": "67.8"
+      "taxa": "66.2"
     },
     {
       "competencia": "2015-01",
-      "taxa": "69.73"
+      "taxa": "67.97"
     },
     {
       "competencia": "2015-02",
-      "taxa": "63.39"
+      "taxa": "61.69"
     },
     {
       "competencia": "2015-03",
-      "taxa": "72.89"
+      "taxa": "70.82"
     },
     {
       "competencia": "2015-04",
-      "taxa": "61.08"
+      "taxa": "59.25"
     },
     {
       "competencia": "2015-05",
-      "taxa": "52.74"
+      "taxa": "51.07"
     },
     {
       "competencia": "2015-06",
-      "taxa": "49.22"
+      "taxa": "47.58"
     },
     {
       "competencia": "2015-07",
-      "taxa": "47.77"
+      "taxa": "46.1"
     },
     {
       "competencia": "2015-08",
-      "taxa": "47.68"
+      "taxa": "45.93"
     },
     {
       "competencia": "2015-09",
-      "taxa": "40.11"
+      "taxa": "38.57"
     },
     {
       "competencia": "2015-10",
-      "taxa": "54.28"
+      "taxa": "52.11"
     },
     {
       "competencia": "2015-11",
-      "taxa": "56.21"
+      "taxa": "53.87"
     },
     {
       "competencia": "2015-12",
-      "taxa": "55.43"
+      "taxa": "53.02"
     },
     {
       "competencia": "2016-01",
-      "taxa": "41.83"
+      "taxa": "39.95"
     },
     {
       "competencia": "2016-02",
-      "taxa": "49.16"
+      "taxa": "46.87"
     },
     {
       "competencia": "2016-03",
-      "taxa": "53.1"
+      "taxa": "50.54"
     },
     {
       "competencia": "2016-04",
-      "taxa": "42.93"
+      "taxa": "40.8"
     },
     {
       "competencia": "2016-05",
-      "taxa": "41.51"
+      "taxa": "39.38"
     },
     {
       "competencia": "2016-06",
-      "taxa": "29.41"
+      "taxa": "27.85"
     },
     {
       "competencia": "2016-07",
-      "taxa": "45.37"
+      "taxa": "42.89"
     },
     {
       "competencia": "2016-08",
-      "taxa": "45.29"
+      "taxa": "42.74"
     },
     {
       "competencia": "2016-09",
-      "taxa": "48.54"
+      "taxa": "45.72"
     },
     {
       "competencia": "2016-10",
-      "taxa": "55.09"
+      "taxa": "51.79"
     },
     {
       "competencia": "2016-11",
-      "taxa": "53.67"
+      "taxa": "50.37"
     },
     {
       "competencia": "2016-12",
-      "taxa": "44.98"
+      "taxa": "42.14"
     },
     {
       "competencia": "2017-01",
-      "taxa": "52.83"
+      "taxa": "49.4"
     },
     {
       "competencia": "2017-02",
-      "taxa": "34.28"
+      "taxa": "32"
     },
     {
       "competencia": "2017-03",
-      "taxa": "36.85"
+      "taxa": "34.34"
     },
     {
       "competencia": "2017-04",
-      "taxa": "42.04"
+      "taxa": "39.11"
     },
     {
       "competencia": "2017-05",
-      "taxa": "41.32"
+      "taxa": "38.36"
     },
     {
       "competencia": "2017-06",
-      "taxa": "46.48"
+      "taxa": "43.09"
     },
     {
       "competencia": "2017-07",
-      "taxa": "45.1"
+      "taxa": "41.73"
     },
     {
       "competencia": "2017-08",
-      "taxa": "50.85"
+      "taxa": "47.01"
     },
     {
       "competencia": "2017-09",
-      "taxa": "43.56"
+      "taxa": "40.24"
     },
     {
       "competencia": "2017-10",
-      "taxa": "60.96"
+      "taxa": "56.26"
     },
     {
       "competencia": "2017-11",
-      "taxa": "49.16"
+      "taxa": "45.33"
     },
     {
       "competencia": "2017-12",
-      "taxa": "55.48"
+      "taxa": "51.11"
     },
     {
       "competencia": "2018-01",
-      "taxa": "55.34"
+      "taxa": "50.94"
     },
     {
       "competencia": "2018-02",
-      "taxa": "53.92"
+      "taxa": "49.58"
     },
     {
       "competencia": "2018-03",
-      "taxa": "54.42"
+      "taxa": "50"
     },
     {
       "competencia": "2018-04",
-      "taxa": "39.59"
+      "taxa": "36.35"
     },
     {
       "competencia": "2018-05",
-      "taxa": "37.58"
+      "taxa": "34.47"
     },
     {
       "competencia": "2018-06",
-      "taxa": "33.67"
+      "taxa": "30.86"
     },
     {
       "competencia": "2018-07",
-      "taxa": "40.56"
+      "taxa": "37.14"
     },
     {
       "competencia": "2018-08",
-      "taxa": "22.77"
+      "taxa": "20.82"
     },
     {
       "competencia": "2018-09",
-      "taxa": "36.63"
+      "taxa": "33.43"
     },
     {
       "competencia": "2018-10",
-      "taxa": "39.71"
+      "taxa": "36.18"
     },
     {
       "competencia": "2018-11",
-      "taxa": "32.09"
+      "taxa": "29.19"
     },
     {
       "competencia": "2018-12",
-      "taxa": "37.69"
+      "taxa": "34.22"
     },
     {
       "competencia": "2019-01",
-      "taxa": "60.19"
+      "taxa": "54.57"
     },
     {
       "competencia": "2019-02",
-      "taxa": "40.05"
+      "taxa": "36.26"
     },
     {
       "competencia": "2019-03",
-      "taxa": "46.23"
+      "taxa": "41.78"
     },
     {
       "competencia": "2019-04",
-      "taxa": "39.29"
+      "taxa": "35.45"
     },
     {
       "competencia": "2019-05",
-      "taxa": "36.11"
+      "taxa": "32.53"
     },
     {
       "competencia": "2019-06",
-      "taxa": "33.56"
+      "taxa": "30.18"
     },
     {
       "competencia": "2019-07",
-      "taxa": "32.88"
+      "taxa": "29.53"
     },
     {
       "competencia": "2019-08",
-      "taxa": "30.96"
+      "taxa": "27.76"
     },
     {
       "competencia": "2019-09",
-      "taxa": "37.09"
+      "taxa": "33.2"
     },
     {
       "competencia": "2019-10",
-      "taxa": "33.94"
+      "taxa": "30.33"
     },
     {
       "competencia": "2019-11",
-      "taxa": "38.2"
+      "taxa": "34.08"
     },
     {
       "competencia": "2019-12",
-      "taxa": "36.9"
+      "taxa": "32.87"
     },
     {
       "competencia": "2020-01",
-      "taxa": "50.35"
+      "taxa": "44.77"
     },
     {
       "competencia": "2020-02",
-      "taxa": "38.01"
+      "taxa": "33.74"
     },
     {
       "competencia": "2020-03",
-      "taxa": "24.48"
+      "taxa": "21.7"
     },
     {
       "competencia": "2020-04",
-      "taxa": "28.1"
+      "taxa": "24.87"
     },
     {
       "competencia": "2020-05",
-      "taxa": "18.3"
+      "taxa": "16.17"
     },
     {
       "competencia": "2020-06",
-      "taxa": "32.27"
+      "taxa": "28.47"
     },
     {
       "competencia": "2020-07",
-      "taxa": "34.04"
+      "taxa": "29.98"
     },
     {
       "competencia": "2020-08",
-      "taxa": "26.7"
+      "taxa": "23.48"
     },
     {
       "competencia": "2020-09",
-      "taxa": "20.6"
+      "taxa": "18.09"
     },
     {
       "competencia": "2020-10",
-      "taxa": "30.25"
+      "taxa": "26.52"
     },
     {
       "competencia": "2020-11",
-      "taxa": "35.03"
+      "taxa": "30.67"
     },
     {
       "competencia": "2020-12",
-      "taxa": "29.55"
+      "taxa": "25.83"
     },
     {
       "competencia": "2021-01",
-      "taxa": "40.34"
+      "taxa": "35.22"
     },
     {
       "competencia": "2021-02",
-      "taxa": "31.26"
+      "taxa": "27.25"
     },
     {
       "competencia": "2021-03",
-      "taxa": "31.81"
+      "taxa": "27.69"
     },
     {
       "competencia": "2021-04",
-      "taxa": "29.96"
+      "taxa": "26.04"
     },
     {
       "competencia": "2021-05",
-      "taxa": "23.33"
+      "taxa": "20.25"
     },
     {
       "competencia": "2021-06",
-      "taxa": "29.87"
+      "taxa": "25.89"
     },
     {
       "competencia": "2021-07",
-      "taxa": "20.28"
+      "taxa": "17.55"
     },
     {
       "competencia": "2021-08",
-      "taxa": "23.82"
+      "taxa": "20.59"
     },
     {
       "competencia": "2021-09",
-      "taxa": "30.32"
+      "taxa": "26.18"
     },
     {
       "competencia": "2021-10",
-      "taxa": "32.65"
+      "taxa": "28.15"
     },
     {
       "competencia": "2021-11",
-      "taxa": "24.3"
+      "taxa": "20.93"
     },
     {
       "competencia": "2021-12",
-      "taxa": "35.5"
+      "taxa": "30.54"
     },
     {
       "competencia": "2022-01",
-      "taxa": "40.17"
+      "taxa": "34.52"
     },
     {
       "competencia": "2022-02",
-      "taxa": "41.29"
+      "taxa": "35.44"
     },
     {
       "competencia": "2022-03",
-      "taxa": "57.12"
+      "taxa": "48.97"
     },
     {
       "competencia": "2022-04",
-      "taxa": "41.16"
+      "taxa": "35.24"
     },
     {
       "competencia": "2022-05",
-      "taxa": "38.74"
+      "taxa": "33.14"
     },
     {
       "competencia": "2022-06",
-      "taxa": "31.65"
+      "taxa": "27.04"
     },
     {
       "competencia": "2022-07",
-      "taxa": "39.79"
+      "taxa": "33.96"
     },
     {
       "competencia": "2022-08",
-      "taxa": "41.55"
+      "taxa": "35.37"
     },
     {
       "competencia": "2022-09",
-      "taxa": "40.96"
+      "taxa": "34.78"
     },
     {
       "competencia": "2022-10",
-      "taxa": "49.74"
+      "taxa": "42.13"
     },
     {
       "competencia": "2022-11",
-      "taxa": "49.74"
+      "taxa": "42.03"
     },
     {
       "competencia": "2022-12",
-      "taxa": "40.96"
+      "taxa": "34.53"
     },
     {
       "competencia": "2023-01",
-      "taxa": "59.1"
+      "taxa": "49.69"
     },
     {
       "competencia": "2023-02",
-      "taxa": "67.88"
+      "taxa": "56.94"
     },
     {
       "competencia": "2023-03",
-      "taxa": "63.78"
+      "taxa": "53.37"
     },
     {
       "competencia": "2023-04",
-      "taxa": "55.59"
+      "taxa": "46.4"
     },
     {
       "competencia": "2023-05",
-      "taxa": "48.57"
+      "taxa": "40.44"
     },
     {
       "competencia": "2023-06",
-      "taxa": "46.23"
+      "taxa": "38.4"
     },
     {
       "competencia": "2023-07",
-      "taxa": "56.18"
+      "taxa": "46.55"
     },
     {
       "competencia": "2023-08",
-      "taxa": "41.55"
+      "taxa": "34.35"
     },
     {
       "competencia": "2023-09",
-      "taxa": "70.8"
+      "taxa": "58.4"
     },
     {
       "competencia": "2023-10",
-      "taxa": "68.46"
+      "taxa": "56.34"
     },
     {
       "competencia": "2023-11",
-      "taxa": "55.01"
+      "taxa": "45.16"
     },
     {
       "competencia": "2023-12",
-      "taxa": "69.63"
+      "taxa": "57.04"
     },
     {
       "competencia": "2024-01",
-      "taxa": "65.54"
+      "taxa": "53.56"
     },
     {
       "competencia": "2024-02",
-      "taxa": "64.37"
+      "taxa": "52.48"
     },
     {
       "competencia": "2024-03",
-      "taxa": "69.05"
+      "taxa": "56.17"
     },
     {
       "competencia": "2024-04",
-      "taxa": "64.37"
+      "taxa": "52.24"
     },
     {
       "competencia": "2024-05",
-      "taxa": "62.03"
+      "taxa": "50.23"
     },
     {
       "competencia": "2024-06",
-      "taxa": "64.95"
+      "taxa": "52.48"
     },
     {
       "competencia": "2024-07",
-      "taxa": "56.76"
+      "taxa": "45.76"
     },
     {
       "competencia": "2024-08",
-      "taxa": "55.59"
+      "taxa": "44.81"
     },
     {
       "competencia": "2024-09",
-      "taxa": "62.61"
+      "taxa": "50.46"
     },
     {
       "competencia": "2024-10",
-      "taxa": "70.22"
+      "taxa": "56.58"
     },
     {
       "competencia": "2024-11",
-      "taxa": "50.91"
+      "taxa": "41.01"
     },
     {
       "competencia": "2024-12",
-      "taxa": "67.29"
+      "taxa": "54.2"
+    },
+    {
+      "competencia": "2025-01",
+      "taxa": "50.89"
+    },
+    {
+      "competencia": "2025-02",
+      "taxa": "53.71"
+    },
+    {
+      "competencia": "2025-03",
+      "taxa": "51.81"
+    },
+    {
+      "competencia": "2025-04",
+      "taxa": "49.45"
+    },
+    {
+      "competencia": "2025-05",
+      "taxa": "48.5"
+    },
+    {
+      "competencia": "2025-06",
+      "taxa": "48.02"
+    },
+    {
+      "competencia": "2025-07",
+      "taxa": "43.3"
+    },
+    {
+      "competencia": "2025-08",
+      "taxa": "58.83"
+    },
+    {
+      "competencia": "2025-09",
+      "taxa": "57.88"
+    },
+    {
+      "competencia": "2025-10",
+      "taxa": "50.35"
+    },
+    {
+      "competencia": "2025-11",
+      "taxa": "55.99"
+    },
+    {
+      "competencia": "2025-12",
+      "taxa": "53.16"
+    },
+    {
+      "competencia": "2026-01",
+      "taxa": "65.86"
+    },
+    {
+      "competencia": "2026-02",
+      "taxa": "54.09"
+    },
+    {
+      "competencia": "2026-03",
+      "taxa": "63.96"
+    },
+    {
+      "competencia": "2026-04",
+      "taxa": "55.96"
+    },
+    {
+      "competencia": "2026-05",
+      "taxa": "65.36"
+    },
+    {
+      "competencia": "2026-06",
+      "taxa": "48.43"
+    },
+    {
+      "competencia": "2026-07",
+      "taxa": "67.7"
     }
   ],
   "anual": [
@@ -569,10 +645,10 @@
     "orgao": "Instituto de Segurança Pública do Rio de Janeiro",
     "taxas_mensais": {
       "url": "https://www.ispdados.rj.gov.br/Arquivos/BaseMunicipioTaxaMes.csv",
-      "sha256": "4aa75a0378f30a441d80e5b848d68a4af146909fd93bfb11c4b244f7b9cfccb4",
+      "sha256": "409d73fabb3ae6059851f9bbf2f2cb81c948377c36d641e0f9e229e54d54c4bf",
       "encoding": "cp1252",
       "inicio": "2014-01",
-      "fim": "2024-12"
+      "fim": "2026-07"
     },
     "taxas_anuais": {
       "url": "https://www.ispdados.rj.gov.br/Arquivos/BaseMunicipioTaxaAno.csv",
@@ -582,7 +658,7 @@
       "fim": "2020"
     },
     "metodologia_populacao": "https://www.ispdados.rj.gov.br/metodologiaCalPopulacao.html",
-    "extracao_utc": "2026-11-15"
+    "extracao_utc": "2026-12-08"
   },
   "ressalvas": [
     "As taxas mensais não são somáveis; para taxa anual utilizar somente a base anual oficial.",
