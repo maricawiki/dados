@@ -7,7 +7,7 @@
   "codigo_ibge": "3302700",
   "periodicidade": "mensal/trimestral conforme ficha",
   "observacoes": [
-    "Série mensal completa de 2024 e 2025, e parcial de janeiro a setembro de 2026.",
+    "Série de 2024-01 a 2026-10; último ano parcial se dezembro não estiver disponível.",
     "Contagens de microdados CAGEDMOV sem ajustes posteriores de declarações fora do prazo e exclusões.",
     "Metodologia do Caged antigo (até 2019) distinta do Novo Caged."
   ],
@@ -17,11 +17,12 @@
     "tipo_arquivo": "CAGEDMOV",
     "situacao_ajustes": "Não aplicados CAGEDFOR e CAGEDEXC",
     "codigo_municipio_mte": "330270",
-    "data_extracao": "2026-11-15",
+    "data_extracao": "2026-12-11",
     "auditorias": [
       "https://github.com/maricawiki/site/actions/runs/43744469074",
       "https://github.com/maricawiki/site/actions/runs/43743357682",
-      "https://github.com/maricawiki/site/actions/runs/43731887554"
+      "https://github.com/maricawiki/site/actions/runs/43731887554",
+      "https://github.com/maricawiki/dados/actions/runs/48723930415"
     ],
     "api": "https://idr.marica.rj.gov.br/api/socioeconomico/boletim",
     "acesso": "2026-11-15",
@@ -191,6 +192,11 @@
         "competencia": "2026-09",
         "ftp": "/pdet/microdados/NOVO CAGED/2026/202609/CAGEDMOV202609.7z",
         "sha256": "967a29800166b32ba4f9d786e95b53122eed6dbd78ca94da783290d67cd5d50d"
+      },
+      {
+        "competencia": "2026-10",
+        "ftp": "/pdet/microdados/NOVO CAGED/2026/202610/CAGEDMOV202610.7z",
+        "sha256": "e95f172377fa8c92ea477c157cc9dae2a40aba4e5d0852b99ed28efc73cebe95"
       }
     ]
   },
@@ -393,6 +399,12 @@
       "admissoes": 1228,
       "desligamentos": 1111,
       "saldo": 117
+    },
+    {
+      "competencia": "2026-10",
+      "admissoes": 1100,
+      "desligamentos": 1349,
+      "saldo": -249
     }
   ],
   "explorador_periodos": {
@@ -407,6 +419,6 @@
     "regra_trimestre": "Somente trimestres completos de três competências podem ser apresentados como resultado trimestral.",
     "regra_ano": "Soma dos meses disponíveis de um ano incompleto deve ser rotulada como parcial, sem estimativa.",
     "primeira_competencia_confirmada": "2024-01",
-    "ultima_competencia_confirmada": "2026-09"
+    "ultima_competencia_confirmada": "2026-10"
   }
 }
